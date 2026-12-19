@@ -1,0 +1,314 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #F5F7F2;
+    color: #17251C;
+}
+
+header {
+    background-color: #142D20;
+    color: white;
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo,
+footer h2 {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.logo span,
+footer h2 span {
+    color: #C8F169;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #D5DED6;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #C8F169;
+}
+
+.nav-button {
+    background: #C8F169;
+    color: #17251C;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.hero {
+    min-height: 620px;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(90deg, #142D20 35%, rgba(20,45,32,0.7)),
+        url("https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=1600") center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle,
+.section-label {
+    color: #A9D94D;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 7vw, 82px);
+    line-height: 1.05;
+    letter-spacing: -4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #C8F169;
+}
+
+.description {
+    color: #CBD7CC;
+    max-width: 480px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 15px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.primary-button {
+    background: #C8F169;
+    color: #17251C;
+}
+
+.primary-button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.secondary-button {
+    border: 1px solid #82958A;
+    color: white;
+}
+
+.secondary-button:hover {
+    background: white;
+    color: #17251C;
+}
+
+.hero-badge {
+    position: absolute;
+    right: 10%;
+    bottom: 65px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.hero-badge span {
+    font-size: 45px;
+    font-weight: 800;
+    color: #C8F169;
+}
+
+.hero-badge p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    line-height: 1.6;
+}
+
+.about,
+.facilities,
+.join {
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.about h2,
+.facilities h2,
+.join h2 {
+    font-size: clamp(30px, 5vw, 44px);
+    letter-spacing: -2px;
+    margin-bottom: 22px;
+}
+
+.about > p:last-child {
+    max-width: 700px;
+    margin: auto;
+    color: #68756B;
+    line-height: 1.9;
+}
+
+.facilities {
+    background: #E9EFE5;
+}
+
+.facility-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.facility-card {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.facility-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(23,37,28,0.1);
+}
+
+.facility-card span {
+    color: #91B83D;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.facility-card h3 {
+    margin: 20px 0 12px;
+    font-size: 21px;
+}
+
+.facility-card p {
+    color: #68756B;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.join {
+    background: #142D20;
+    color: white;
+}
+
+.join > p:not(.section-label) {
+    color: #CBD7CC;
+    margin-bottom: 30px;
+}
+
+footer {
+    background: #0C1D13;
+    color: white;
+    text-align: center;
+    padding: 45px 15px;
+}
+
+footer p {
+    color: #AAB9AD;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+footer .copyright {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #304237;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        height: auto;
+        padding: 20px 0;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .hero {
+        min-height: 600px;
+        padding: 90px 7%;
+    }
+
+    .hero-badge {
+        display: none;
+    }
+
+    .facility-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .facilities,
+    .join {
+        padding: 75px 7%;
+    }
+}
+
+@media (max-width: 420px) {
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

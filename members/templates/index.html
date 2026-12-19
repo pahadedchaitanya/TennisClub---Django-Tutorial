@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+    {% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACE Tennis Club</title>
+    <link rel="stylesheet" href="{% static 'css/index.css' %}">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">ACE<span>.</span></h2>
+
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#about">About</a>
+                <a href="#facilities">Facilities</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <a href="#join" class="nav-button">Join Us</a>
+        </nav>
+
+        <section class="hero">
+            <div class="hero-content">
+                <p class="subtitle">WELCOME TO ACE TENNIS CLUB</p>
+
+                <h1>PLAY HARD.<br>PLAY <span>YOUR BEST.</span></h1>
+
+                <p class="description">
+                    Discover your passion for tennis. Improve your game,
+                    challenge yourself and become part of our community.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#join" class="primary-button">Get Started</a>
+                    <a href="#about" class="secondary-button">Explore More</a>
+                </div>
+            </div>
+
+            <div class="hero-badge">
+                <span>01</span>
+                <p>YOUR GAME.<br>YOUR LEGACY.</p>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section class="about" id="about">
+            <p class="section-label">WHO WE ARE</p>
+            <h2>More Than Just a Game.</h2>
+
+            <p>
+                ACE Tennis Club is a place where passion meets performance.
+                Whether you are a beginner or an experienced player,
+                we provide the environment to develop your skills,
+                build confidence and enjoy the sport.
+            </p>
+        </section>
+
+        <section class="facilities" id="facilities">
+            <p class="section-label">WHAT WE OFFER</p>
+            <h2>Experience the Game.</h2>
+
+            <div class="facility-grid">
+                <div class="facility-card">
+                    <span>01</span>
+                    <h3>Professional Courts</h3>
+                    <p>Enjoy quality playing surfaces designed for your game.</p>
+                </div>
+
+                <div class="facility-card">
+                    <span>02</span>
+                    <h3>Expert Coaching</h3>
+                    <p>Learn techniques and improve with structured training.</p>
+                </div>
+
+                <div class="facility-card">
+                    <span>03</span>
+                    <h3>Club Tournaments</h3>
+                    <p>Challenge yourself and compete with fellow players.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="join" id="join">
+            <p class="section-label">YOUR NEXT MOVE</p>
+            <h2>Ready to Serve?</h2>
+            <p>Your tennis journey starts here.</p>
+            <a href="#contact" class="primary-button">Become a Member</a>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <h2>ACE<span>.</span></h2>
+        <p>Where Passion Meets Performance.</p>
+        <p class="copyright">&copy; 2026 ACE Tennis Club. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
