@@ -8,5 +8,9 @@ def index(request):
     return HttpResponse(template.render())
 
 def members(request):
-    members_list = Member.objects.all()
-    return render(request, 'members.html', {'members_list': members_list})
+    mymembers = Member.objects.all().values()
+    template = loader.get_template('members.html')
+    context = {
+    'mymembers': mymembers,
+  }
+    return HttpResponse(template.render(context, request))
